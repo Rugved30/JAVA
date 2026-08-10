@@ -1,0 +1,23 @@
+package arrays;
+
+import java.util.Scanner;
+
+public class TicTacToe {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String box[][] = {
+				{"","",""},
+				{"","",""},
+				{"","",""}
+		};
+		box[0][0] = "X";
+		//String userInput = sc.next();
+		
+		for(String i[]:box) {
+			for(String j:i) {
+				System.out.print(" "+j);
+			}
+			System.out.println();
+		}
+	}
+}

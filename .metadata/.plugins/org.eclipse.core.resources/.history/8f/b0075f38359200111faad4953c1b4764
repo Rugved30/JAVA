@@ -1,0 +1,48 @@
+package ticketbooking;
+
+public class Show {
+	private int id;
+	private Movie movie;;
+	private int screenId = 1;
+	private int startTime = 4;
+	private int endTime = 7;
+
+	public Show(int id, int screenId, int startTime, int endTime) {
+		this.id = id;
+		this.screenId = screenId;
+		this.startTime = startTime;
+		this.endTime = endTime;
+	}
+
+	public int getId() {
+		return id;
+	}
+
+	public void setId(int id) {
+		this.id = id;
+	}
+
+	public int getScreenId() {
+		return screenId;
+	}
+
+	public void setScreenId(int screenId) {
+		this.screenId = screenId;
+	}
+
+	public int getStartTime() {
+		return startTime;
+	}
+
+	public void setStartTime(int startTime) {
+		this.startTime = startTime;
+	}
+
+	public int getEndTime() {
+		return endTime;
+	}
+
+	public void setEndTime(int endTime) {
+		this.endTime = endTime;
+	}
+}

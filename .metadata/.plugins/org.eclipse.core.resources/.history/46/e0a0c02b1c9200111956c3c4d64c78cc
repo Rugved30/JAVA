@@ -1,0 +1,57 @@
+package arrays;
+
+public class Array2D {
+	
+	public void example4() {
+		int seats[][] = {
+				{1,0},{1,1},{0,1},{0,0}
+		};
+		int booked = 0;
+		int notBooked = 0;
+		for(int i[]: seats) {
+			for(int j:i) {
+				if(j==0) booked++;
+				else notBooked++;
+			}
+		}
+		System.out.println(booked + " " + notBooked);
+	}
+	
+	public void example3(int[][] marks) {
+		
+		int sum=0;
+		for(int i=0;i<marks.length;i++) {
+			for(int j=0;j<marks[i].length;j++) {
+				sum += marks[i][j];
+			}
+			System.out.println(sum);
+			sum=0;
+		}
+		
+	}
+	
+	public void example2(int[][] marks) {
+		for(int i[]:marks) {
+			for(int j:i) {
+				System.out.print(j + " ");
+			}
+		}
+	}
+	
+	public void example1(int[][] marks) {
+		for(int i=0;i<marks.length;i++) {
+			for(int j=0;j<marks[i].length;j++) {
+				System.out.print(marks[i][j] + " ");
+			}
+		}
+	}
+	
+	public static void main(String[] args) {
+		
+		int[][] marks = {{12,56,85,65},{1,5,9,6},{34,45,78,89}};
+		
+		Array2D obj = new Array2D();
+		obj.example4();
+	}
+}
+

@@ -1,0 +1,10 @@
+package ticketbooking;
+
+import java.util.*;
+
+public class Booking {
+	private Long id;
+	private User user;
+	private Show show;
+	private List<Seat> seats;
+}

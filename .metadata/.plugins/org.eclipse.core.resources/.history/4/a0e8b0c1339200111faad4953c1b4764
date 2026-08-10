@@ -1,0 +1,17 @@
+package ticketbooking;
+
+import java.util.*;
+
+public class Location {	
+	
+	private Theatre theatre;
+	
+	public static void main(String[] args) {
+		ArrayList<String> locationArr = new ArrayList<>();
+		locationArr.add("andheri");
+		locationArr.add("malad");
+		locationArr.add("borivali");
+		locationArr.add("bandra");
+	}
+	
+}

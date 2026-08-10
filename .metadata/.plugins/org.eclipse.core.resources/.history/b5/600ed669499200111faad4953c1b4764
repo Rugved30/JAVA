@@ -1,0 +1,62 @@
+package ticketbooking;
+
+import java.util.*;
+
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+				//Movie ArrayList
+				ArrayList<Movie> movieList = new ArrayList<>();
+				Movie movie1 = new Movie(1,"DDLJ");
+				Movie movie2 = new Movie(2, "Spider Man");
+				movieList.add(movie1);
+				movieList.add(movie2);
+				
+				//Theatre ArrayList
+				ArrayList<Theatre> theatreList = new ArrayList<>();
+				Theatre theatre1 = new Theatre(1,"Capitol Cinema","CSMT");
+				Theatre theatre2 = new Theatre(2,"PVR Cinema","Andheri");
+				Theatre theatre3 = new Theatre(3,"Movie Max","Bandra");
+				Theatre theatre4 = new Theatre(4,"Thane PVR","Thane");
+		
+		//User
+		//NAME
+		System.out.println("Enter your name: ");
+		String userName = sc.next();
+		
+		//age
+		System.out.println("Enter your age: ");
+		int userAge = sc.nextInt();
+		
+		ArrayList<User> userList = new ArrayList<>();
+		//object
+		User user1 = new User(1,userName,userAge);
+		userList.add(user1);
+		
+		
+		
+		for (User users: userList) {
+			System.out.println(users.getId() + " " + users.getName() + " " + users.getAge());
+		}
+		
+		//checking if the user exist or not.
+		for(User users: userList) {
+			if(userName == users.getName() && userAge == users.getAge()) System.out.println("User verified");
+			else System.out.println("User not verified");
+		}
+		
+		//User will select a movie
+		System.out.println("Select movie to watch.");
+		for (Movie movies: movieList) {
+			System.out.println(movies.getId() + " " + movies.getName());
+		}
+		
+		int movieSelect = sc.nextInt();
+		
+		//User will SELECT THEATRE
+		System.out.print("Select a theatre: ");
+		
+		
+	}
+}

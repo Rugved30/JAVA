@@ -1,0 +1,12 @@
+package recursion;
+
+public class Program1 {
+	public int sum(int n, int count) {
+		return n;
+	}
+	public static void main(String[] args) {
+		Program1 obj = new Program1();
+		int ans = obj.sum(1, 5);
+		System.out.println(ans);
+	}
+}

@@ -1,0 +1,21 @@
+package arrays;
+
+public class Program1 {
+	public void vowels(char[] arrVowels) {
+		for(char chr: arrVowels) {
+			if(chr == 'a' || chr == 'e' || chr == 'i' || chr == 'o' || chr == 'u') {
+				System.out.println(chr + " vowels");
+			}
+			else System.out.println(chr + " not a vowel");
+		}
+	}
+	
+	public static void main(String[] args) {
+		int[] arr = {6,10,15,20,19};
+		double marks[] = {12.56,78.89,34.90};
+		char characters[] = {'a','b','@'};
+		for(double db: marks) {
+			System.out.println(db);
+		}
+	}
+}

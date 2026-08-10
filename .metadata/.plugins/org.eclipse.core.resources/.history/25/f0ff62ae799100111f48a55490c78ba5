@@ -1,0 +1,5 @@
+package com.rugved.carRental.repositories;
+
+public class UserRepository extends JPArE {
+	
+}

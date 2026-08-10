@@ -1,0 +1,14 @@
+package recursion;
+
+public class Program1 {
+	public int sum(int n, int count) {
+		if(count<=0) return n;
+		n += count;
+		return count-1;
+	}
+	public static void main(String[] args) {
+		Program1 obj = new Program1();
+		int ans = obj.sum(0,5);
+		System.out.println(ans);
+	}
+}

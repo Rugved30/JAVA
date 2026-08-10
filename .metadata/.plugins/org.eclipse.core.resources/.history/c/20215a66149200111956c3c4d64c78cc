@@ -1,0 +1,43 @@
+package arrays;
+
+public class Program1 {
+	
+	public void vow(char[] arrVowels) {
+		boolean a = false;
+		boolean e = false;
+		boolean i = false;
+		boolean o = false;
+		boolean u = false;
+		
+		int count = 0;
+		for(char chr: arrVowels) {
+			if(chr == 'a' || chr == 'e' || chr == 'i' || chr == 'o' || chr == 'u') {
+				a = true;
+				e = true;
+				i = true;
+				o = true;
+				u = true;
+			}
+			
+		}
+		if(count == 5) {
+			System.out.println("all vowels are present");
+		}
+	}
+	
+	public void vowels(char[] arrVowels) {
+		boolean isBoolean = false;
+		for(char chr: arrVowels) {
+			if(chr == 'a' || chr == 'e' || chr == 'i' || chr == 'o' || chr == 'u') {
+				
+			}
+			else System.out.println(chr + " not a vowel");
+		}
+	}
+	
+	public static void main(String[] args) {
+		char[] arrVowels = {'a','b','c','e','i','o','u'};
+		Program1 obj = new Program1();
+		obj.vow(arrVowels);
+	}
+}

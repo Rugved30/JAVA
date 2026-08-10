@@ -1,0 +1,11 @@
+package arrays;
+
+public class Program1 {
+	public static void main(String[] args) {
+		int[] arr = {6,10,15,20,19};
+		char characters[] = {'a','b','@'};
+		for(char chr: characters) {
+			System.out.println(chr);
+		}
+	}
+}

@@ -1,0 +1,18 @@
+package arrays;
+
+public class Program1 {
+	public void vowels(char[] arrVowels) {
+		for(char chr: arrVowels) {
+			if(chr == 'a' || chr == 'e' || chr == 'i' || chr == 'o' || chr == 'u') {
+				System.out.println(chr + " vowels");
+			}
+			else System.out.println(chr + " not a vowel");
+		}
+	}
+	
+	public static void main(String[] args) {
+		char[] arrVowels = {'a','b','c','e','i'};
+		Program1 obj = new Program1();
+		obj.vowels(arrVowels);
+	}
+}

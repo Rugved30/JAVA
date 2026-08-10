@@ -1,0 +1,17 @@
+package arrays;
+
+public class Quiz {
+	public static void main(String[] args) {
+		String quiz[][] = {
+				{"5+3??","1","2","3","5","8"},
+				{"Prime Minister of India?","Rahul Gandhi","Draupaudi Murmu","Manmohan Singh","Narendra Modi"},
+				{"Latest movie which is based on spy?","Jagga Jasus","Border","Raazi","DDLJ","Dhurandhar"},
+		};
+		
+		for(String i[]:quiz) {
+			for(String j:i) {
+				System.out.println(j);
+			}
+		}
+	}
+}

@@ -1,0 +1,12 @@
+package arrays;
+
+public class Program1 {
+	public static void main(String[] args) {
+		int[] arr = {6,10,15,20,19};
+		double marks[] = {12.56,78.89,34.90};
+		char characters[] = {'a','b','@'};
+		for(double db: marks) {
+			System.out.println(db);
+		}
+	}
+}

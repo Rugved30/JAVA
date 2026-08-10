@@ -1,0 +1,17 @@
+package arrays;
+
+public class TicTacToe {
+	public static void main(String[] args) {
+		int box[][] = {
+				{0,0,0},
+				{0,0,0},
+				{0,0,0}
+		};
+		
+		for(int i[]:box) {
+			for(int j:i) {
+				System.out.println(" "+j);
+			}
+		}
+	}
+}

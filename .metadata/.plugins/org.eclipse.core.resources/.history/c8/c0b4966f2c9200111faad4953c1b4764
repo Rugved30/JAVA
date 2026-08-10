@@ -1,0 +1,50 @@
+package ticketbooking;
+
+import java.util.*;
+
+public class Main {
+	public static void main(String[] args) {
+		/*Scanner sc = new Scanner(System.in);
+		
+		//User
+		//NAME
+		System.out.println("Enter your name: ");
+		String userName = sc.next();
+		
+		//age
+		System.out.println("Enter your age: ");
+		int userAge = sc.nextInt();
+		
+		ArrayList<User> userList = new ArrayList<>();
+		//object
+		User user1 = new User(1,userName,userAge);
+		userList.add(user1);
+		
+		
+		
+		for (User users: userList) {
+			System.out.println(users.getId() + " " + users.getName() + " " + users.getAge());
+		}*/
+		String[] locationArray = {"andheri","malad","borivali","bandra"};
+		
+		System.out.println("Select a location.");
+		for(String str:locationArray) {
+			System.out.println(str);
+		}
+		
+		//Movie
+		/*ArrayList<Movie> movieList = new ArrayList<>();
+		Movie movie1 = new Movie(1,"Khashaba");
+		Movie movie2 = new Movie(2, "Spider Man");
+		movieList.add(movie1);
+		movieList.add(movie2);
+		
+		System.out.println("Select movie to watch.");
+		for (Movie movies: movieList) {
+			System.out.println(movies.getId() + " " + movies.getName());
+		}
+		
+		int movieSelect = sc.nextInt();
+		*/
+	}
+}
